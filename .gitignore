@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor
+.vscode/
+
+# Large datasets / artifacts
+CLIP/dataset/
+Vit_base/dataset/
+HF/drug-reviews/
+HF/*.jsonl
+HF/*.tsv
+HF/*.zip
+HF/*.gz
+HF/*.arrow
+
+# Local model weights / checkpoints
+models/
+outputs/
+CLIP/outputs/
+CLIP/lr_1e-4/
+CLIP/lr_3e-4/
+CLIP/100epoch_1e-4/
+Vit_base/outputs/
+Vit_base/学习率对比实验/
+Vit_base/优化器对比实验/
+Vit_base/消融实验/
+
+# Binary checkpoints
+*.pt
+*.pth
+*.bin
+*.npz
+
+# Generated figures
+*.png
+*.jpg
+*.jpeg
+
+# Embedded external repo
+pytorch-image-models/
