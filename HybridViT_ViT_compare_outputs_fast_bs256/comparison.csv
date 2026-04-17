@@ -1,0 +1,3 @@
+model,best_val_acc,best_epoch,final_val_acc,params,total_train_time_sec,avg_epoch_time_sec
+tiny,0.687016,48,0.686700,14617060,15719.54,314.39
+hybrid,0.746565,48,0.745775,15070180,16171.73,323.43
